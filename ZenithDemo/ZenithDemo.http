@@ -1,0 +1,6 @@
+@ZenithDemo_HostAddress = http://localhost:5145
+
+GET {{ZenithDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
