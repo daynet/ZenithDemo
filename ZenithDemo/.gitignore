@@ -1,8 +1,48 @@
-﻿bin/
-obj/
-*.user
-*.suo
-*.vs/
-*.vscode/
+﻿## Ignore Visual Studio files
 .vs/
-appsettings.Development.json
+.vscode/
+
+## Ignore .NET Core build output
+bin/
+obj/
+
+## Ignore NuGet packages
+*.nupkg
+*.nuget.props
+*.nuget.targets
+
+## Ignore project file changes
+*.csproj.user
+
+## Ignore test results
+TestResults/
+
+## Ignore dotnet core specific files
+*.dbmdl
+*.suo
+*.userosscache
+*.VC.db
+
+## Ignore debug and release folders
+Debug/
+Release/
+
+## Ignore log files
+*.log
+
+## Ignore application specific files
+appsettings*.json.user
+appsettings*.json.Development
+appsettings*.json.Production
+
+## Ignore Docker files
+docker-compose*.override.yml
+docker-compose*.prod.yml
+
+## Ignore other files
+.dockerignore
+docker-compose.dcproj
+Dockerfile*
+
+## Ignore user specific files
+*.user
